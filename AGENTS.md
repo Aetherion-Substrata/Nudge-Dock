@@ -72,3 +72,11 @@ agent can land in the middle of yours. A result that starts `[queued Ns]` waited
 2. `nudge_dock_seats` → find the other agent's seat.
 3. `nudge_dock_send {"seat": "<their seat>", "steps": ["<their chat>"], "text": "poll the board", "from": "<you>"}`
 4. Look at the screenshots in the result: right window, right chat, message sent.
+
+## Step columns (0.5.0)
+
+- A send with no `steps` runs the seat's whole column top to bottom (1, 2, 3 ...), then types into the seat. Pass `steps: []` to skip the column, or a list to run just those, in that order.
+- The bar lights each step green as it runs, then the seat.
+- `nudge_dock_step_add {seat, x, y, w?, h?, name?}` adds a step at the bottom of a seat's column: a click target at a screen point (physical pixels).
+- `nudge_dock_step_remove {seat, step}` removes one.
+- When a run ends, focus goes back to the window that was in front when it started. Nudge Dock never un-maximises a window; it only brings back minimised ones.

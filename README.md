@@ -15,8 +15,13 @@ move or resize the window.
 - Works with closed apps that expose nothing of their own.
 - Up to ten seats, each with its own colour.
 - Chimes: hold a seat and hang steps under it - click targets like one chat in a
-  sidebar. Agents run the steps in order, so one seat reaches the exact
-  conversation they need, every time.
+  sidebar. Press the seat and the column runs 1, 2, 3, then the seat, so one seat
+  reaches the exact conversation it needs, every time.
+- Run lights: the column drops open and each step turns green as it runs, then the
+  seat, so you can watch the order happen.
+- Agents can hang steps too: one call adds a click target to a seat's column.
+- Full screen stays full screen: a run on one screen never knocks the window you're
+  watching on another out of full screen, and focus comes back to it when the run ends.
 - Every send comes back with screenshots, so the agent sees it landed in the
   right window and the right chat.
 - Three modes per seat: nudge (wake only), own (preset text), free (any text).
